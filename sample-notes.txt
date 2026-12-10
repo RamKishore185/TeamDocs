@@ -1,0 +1,10 @@
+Product planning notes
+
+Goal: Create a lightweight shared workspace.
+
+Priorities:
+- Create and edit documents
+- Share with a teammate
+- Save and reopen documents
+
+Next step: Review feedback together.
